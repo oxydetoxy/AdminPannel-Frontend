@@ -1,0 +1,64 @@
+{
+  "categories": [
+    {
+      "value": 40,
+      "heading": "Laptos"
+    },
+    {
+      "value": 95,
+      "heading": "Shoes"
+    },
+    {
+      "value": 80,
+      "heading": "Camera"
+    },
+    {
+      "value": 77,
+      "heading": "Jeans"
+    }
+  ],
+  "transactions": [
+    {
+      "id": "kafka",
+      "amount": 4000,
+      "qty": 5,
+      "discount": 300,
+      "status": "Processing"
+    },
+    {
+      "id": "kafka",
+      "amount": 4000,
+      "qty": 5,
+      "discount": 300,
+      "status": "Processing"
+    },
+    {
+      "id": "kafka",
+      "amount": 4000,
+      "qty": 5,
+      "discount": 300,
+      "status": "Processing"
+    },
+    {
+      "id": "kafka",
+      "amount": 4000,
+      "qty": 5,
+      "discount": 300,
+      "status": "Processing"
+    },
+    {
+      "id": "kafka",
+      "amount": 4000,
+      "qty": 5,
+      "discount": 300,
+      "status": "Processing"
+    },
+    {
+      "id": "kafka",
+      "amount": 4000,
+      "qty": 5,
+      "discount": 300,
+      "status": "Processing"
+    }
+  ]
+}
