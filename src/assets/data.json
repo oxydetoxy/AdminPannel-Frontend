@@ -21,42 +21,42 @@
     {
       "id": "kafka",
       "amount": 4000,
-      "qty": 5,
+      "quantity": 5,
       "discount": 300,
       "status": "Processing"
     },
     {
       "id": "kafka",
       "amount": 4000,
-      "qty": 5,
+      "quantity": 5,
       "discount": 300,
       "status": "Processing"
     },
     {
       "id": "kafka",
       "amount": 4000,
-      "qty": 5,
+      "quantity": 5,
       "discount": 300,
       "status": "Processing"
     },
     {
       "id": "kafka",
       "amount": 4000,
-      "qty": 5,
+      "quantity": 5,
       "discount": 300,
       "status": "Processing"
     },
     {
       "id": "kafka",
       "amount": 4000,
-      "qty": 5,
+      "quantity": 5,
       "discount": 300,
       "status": "Processing"
     },
     {
       "id": "kafka",
       "amount": 4000,
-      "qty": 5,
+      "quantity": 5,
       "discount": 300,
       "status": "Processing"
     }

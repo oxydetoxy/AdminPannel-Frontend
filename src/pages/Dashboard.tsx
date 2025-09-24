@@ -6,6 +6,7 @@ import data from "../assets/data.json";
 import { Barchart } from "../components/charts";
 import { BiMaleFemale } from "react-icons/bi";
 import { Doughnut } from "react-chartjs-2";
+import DashboardTable from "../components/DashboardTable";
 
 const userImage =
   "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSJxA5cTf-5dh5Eusm0puHbvAhOrCRPtckzjA&usqp=CAU";
@@ -134,11 +135,19 @@ const Dashboard = () => {
                     data: [12, 19],
                     backgroundColor: ["hsl(340,82%,56%)", "hsl(220,82%,56%)"],
                   },
+                  
                 ],
+               
               }}
+             options={{
+              cutout:90
+             }}
+              
             />
             <p> <BiMaleFemale/></p>
+            
           </div>
+          <DashboardTable data={data.transactions}/>
         </section>
       </main>
     </div>
